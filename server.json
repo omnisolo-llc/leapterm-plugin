@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.omnisolo-llc/leapterm",
+  "title": "LeapTerm",
+  "description": "Remote project files, Git, sandboxed jobs, and providers on authorized LeapTerm devices.",
+  "version": "0.2.0",
+  "websiteUrl": "https://leapterm.com",
+  "repository": {
+    "url": "https://github.com/omnisolo-llc/leapterm-plugin",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://cloud.leapterm.com/icons/Icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.leapterm.com/v1/mcp"
+    }
+  ]
+}

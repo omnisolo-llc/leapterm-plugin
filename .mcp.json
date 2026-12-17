@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "leapterm": {
+      "type": "http",
+      "url": "https://api.leapterm.com/v1/mcp"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "leapterm",
+  "interface": {
+    "displayName": "LeapTerm"
+  },
+  "plugins": [
+    {
+      "name": "leapterm",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "leapterm",
+  "description": "Official LeapTerm remote project plugin and MCP integration for authorized devices.",
+  "owner": {
+    "name": "LeapTerm",
+    "email": "support@leapterm.com"
+  },
+  "plugins": [
+    {
+      "name": "leapterm",
+      "description": "Work on explicitly authorized remote projects with guarded files and Git, observable sandboxed jobs, and owner-configured providers. Includes target selection and recovery workflows.",
+      "version": "0.2.0",
+      "author": {
+        "name": "LeapTerm",
+        "url": "https://leapterm.com"
+      },
+      "category": "development",
+      "homepage": "https://leapterm.com",
+      "repository": "https://github.com/omnisolo-llc/leapterm-plugin",
+      "source": "./"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "name": "leapterm",
+  "version": "0.2.0",
+  "description": "Work on explicitly authorized remote projects with guarded files and Git, observable sandboxed jobs, and owner-configured providers. Includes target selection and recovery workflows.",
+  "author": {
+    "name": "LeapTerm",
+    "url": "https://leapterm.com"
+  },
+  "homepage": "https://leapterm.com",
+  "repository": "https://github.com/omnisolo-llc/leapterm-plugin",
+  "license": "MIT",
+  "keywords": [
+    "development",
+    "remote",
+    "files",
+    "git",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "LeapTerm",
+    "shortDescription": "Your authorized remote tools",
+    "longDescription": "Connect your existing LeapTerm account to discover enrolled devices and work on explicitly authorized projects. Read and search files, make revision-checked edits, and run commands in owner-configured project sandboxes. Commands require an online agent and the necessary account, project, and runtime permissions. Optional providers depend on what the owner has installed. Enrollment alone does not grant command access. Revoke an assistant connection or device from LeapTerm account settings.",
+    "developerName": "LeapTerm",
+    "category": "Productivity",
+    "capabilities": [
+      "Discover devices",
+      "Read project files",
+      "Edit authorized files",
+      "Run sandboxed commands"
+    ],
+    "websiteURL": "https://leapterm.com",
+    "supportURL": "https://docs.leapterm.com/",
+    "privacyPolicyURL": "https://leapterm.com/privacy/",
+    "defaultPrompt": [
+      "Show my LeapTerm devices and their runtime status.",
+      "Read the README in my authorized LeapTerm project.",
+      "Run the tests in my selected LeapTerm project and report the actual result."
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "leapterm": {
+      "type": "streamable-http",
+      "url": "https://api.leapterm.com/v1/mcp"
+    }
+  }
+}

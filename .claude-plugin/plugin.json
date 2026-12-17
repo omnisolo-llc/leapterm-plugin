@@ -1,0 +1,21 @@
+{
+  "name": "leapterm",
+  "version": "0.2.0",
+  "description": "Work on explicitly authorized remote projects with guarded files and Git, observable sandboxed jobs, and owner-configured providers. Includes target selection and recovery workflows.",
+  "author": {
+    "name": "LeapTerm",
+    "url": "https://leapterm.com"
+  },
+  "homepage": "https://leapterm.com",
+  "keywords": [
+    "development",
+    "remote",
+    "files",
+    "git",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "repository": "https://github.com/omnisolo-llc/leapterm-plugin",
+  "license": "MIT"
+}
