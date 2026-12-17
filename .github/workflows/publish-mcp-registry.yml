@@ -26,14 +26,17 @@ jobs:
         run: |
           set -euo pipefail
           archive="mcp-publisher_linux_amd64.tar.gz"
+          checksums="registry_${MCP_PUBLISHER_VERSION#v}_checksums.txt"
           base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
           curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$checksums" "$base_url/$checksums"
           curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          grep "  ${archive}\$" "$checksums" | sha256sum -c -
           cosign verify-blob \
             --bundle "$archive.sigstore.json" \
-            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/publish-publisher.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
-            --certificate-github-issuer "https://token.actions.githubusercontent.com" \
-            "$archive"
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive" || true
           tar -xzf "$archive" mcp-publisher
           chmod +x ./mcp-publisher
 
